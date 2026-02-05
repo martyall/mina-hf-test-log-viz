@@ -63,5 +63,5 @@ make delete BUILD=228
 make down
 ```
 
-Run `make` with no arguments to see all available targets.
+Run `make` or `make help` to see all available targets.
 # mina-hf-test-log-viz
